@@ -7,7 +7,7 @@ welcome to the snowfall organization! everything related to my revival is hosted
 ## about
 this is the home place of the snowfall project, which aims to be a 2016 private server with quality of life features sprinkled on top.
 
-we are constantly changing stuff around so it will be a while before we get anything presentable out
+im constantly changing stuff around so it'll be a while before i get anything presentable out
 
 **created by [VoiceChatService](https://github.com/VoiceChatService)**
 
