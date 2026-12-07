@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SnowfallRBX/.github/refs/heads/main/assets/org_logo.png" alt="Snowfall Development Logo" width="500" />
+  <img src="../assets/org_logo.png?raw=true" alt="Snowfall Development Logo" width="500" />
 </div>
 <h1></h1>
 welcome to the snowfall organization! everything related to my revival is hosted here, and who knows, maybe ill share a thing or two publicly
